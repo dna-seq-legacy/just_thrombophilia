@@ -1,5 +1,5 @@
 title: Thrombophilia risks postaggregator
-version: 0.1.2
+version: 0.2.0
 data_version: 0.1.0
 name: just_thrombophilia
 type: postaggregator
@@ -36,8 +36,8 @@ output_columns:
   hidden: true
   desc: dummy column
 developer:
-  name: Just-DNA-Seq
-  organization: Just-DNA-Seq
+  name: "DNA-seq"
+  organization: "DNA-seq"
   email: "just.dna.seq@gmail.com"
   website: "https://dna-seq.github.io/"
   citation: ""
@@ -45,3 +45,4 @@ release_note:
 0.1.0: initial version
 0.1.1: bug fix in ref_homo
 0.1.2: fix of a minor bug
+0.2.0: added LLM summarization
